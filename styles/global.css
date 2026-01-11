@@ -2,4 +2,25 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  font-family: "Poppins", serif;
+}
+:root{
+
+  /* Variavel de core do produto */
+
+  --brand-color: #EF5F4C;
+
+  /* Variaveis de cores do Corpo / body */
+
+  --shape-transparency: #ffffff91;
+  --background-color: #FFFFFF;
+  --surface-color:#F5F5F5;
+  --skeleton-color:#D9D9D9;
+
+/* Variaveis de cores do texto */
+
+  --text-color-primary: #313131;
+  --text-color-secondary:#6C6C6C;
+
+
 }
