@@ -27,8 +27,8 @@
   --font-family: "Poppins", serif;
   --text-lg: bold 32px/125% var(--font-family);
   --text: 16px/150% var(--font-family);
-  --text-md: 14px/175% var(--font-family);
-  --text-sm: 12px/175% var(--font-family);
+  --text-md: 14px/170% var(--font-family);
+  --text-sm: 12px/170% var(--font-family);
 
 }
 body{
@@ -51,8 +51,12 @@ a:hover{
   padding-inline: 20px;
   width: 1280px;
   margin-inline: auto;
+}
 
 .bg-surface-color{
   background-color: var(--surface-color);
-} 
 }
+
+
+
+
