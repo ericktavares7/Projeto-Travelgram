@@ -49,13 +49,14 @@ a:hover{
 
 .container{
   padding-inline: 20px;
-  width: 1280px;
+  width: min(1280px, 100%);
   margin-inline: auto;
 }
 
-.bg-surface-color{
+.container-header{
   background-color: var(--surface-color);
 }
+
 
 
 
